@@ -40,9 +40,7 @@
     under Run different things)
     1.  run Shell-Project
     2.  import DemoTopic or other Topic from the content git  
-        check git repository out
-        from <https://git.marugoto.s3it.uzh.ch/lit/content>  
-        Login credentials you will find in 1password
+        check git repository out from a content repository
     3.  create a user that you can log in
 
 ### Problems
