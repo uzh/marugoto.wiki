@@ -65,13 +65,13 @@ To authenticate via Swagger UI:
     endpoint to generate a token
 2.  copy token to clipboard (including "**Bearer** ")
 3.  Click on Authorize button in Swagger:  
-    ![](attachments/580026399/646316048.png?width=150){width="150"}
+    ![](https://github.com/uzh/marugoto/raw/master/img/646316048.png?width=150)
 4.  Paste token afterwards (including "Bearer ")  
-    ![](attachments/580026399/646414343.png?width=300){width="300"}
+    ![](https://github.com/uzh/marugoto/raw/master/img/646414343.png?width=300)
 5.  Click on A**uthorize**
 6.  Every request having a **lock symbol** will now use the supplied
     token for authentication:  
-    ![](attachments/580026399/646283277.png?width=400){width="400"}
+    ![](https://github.com/uzh/marugoto/raw/master/img/646283277.png?width=400)
 
   
 
@@ -80,14 +80,3 @@ To authenticate via Swagger UI:
 To be implemented.
 
   
-
-  
-
-## Attachments:
-
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Swagger
-UI.png](attachments/580026399/646316048.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Swagger UI
-(1).png](attachments/580026399/646414343.png) (image/png)  
-![](images/icons/bullet_blue.gif){width="8" height="8"} [Swagger UI
-(2).png](attachments/580026399/646283277.png) (image/png)  
