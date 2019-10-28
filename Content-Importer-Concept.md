@@ -47,7 +47,7 @@ import-config.json in folder named "generated", like in the image below
 
   
 
-![](attachments/717225995/734035978.png)
+![](https://github.com/uzh/marugoto/raw/master/img/734035978.png)
 
 # Example for inserting a Topic
 
