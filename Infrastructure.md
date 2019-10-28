@@ -15,6 +15,13 @@ If the importer is broken without a message right..
 5.  then deactivate the plantation lives with the lowest number.  
     with set-topic-state xxxx
 
+1. run ./shell and then list the topics with "list-topics"
+2. deactivate the topic with problems with "set-topic-state xxxx"
+3. delete the hidden folder in /content/ for the 
+for plantation-lives it is .testenvironment
+4. remove the file checkpoint file for plantation lives
+run ./lives-in-transit/batch/check_plantation.sh or wait until the importer runs automaticaly 
+
 With command "help" you get a list of all possible commands.  
 and with exit you can exit from the shell console.
 
