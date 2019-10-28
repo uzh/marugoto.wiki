@@ -34,7 +34,7 @@
 8.  **Add --marugoto.dev.root.dir=/Daten/workspace-sts/marugoto to the
     program arguments for shell and Backend-Application, like in the
     screenshot is  
-    ![](attachments/636289026/789577794.png?height=250){height="250"}**
+    ![](https://github.com/uzh/marugoto/raw/master/img/789577794.png?height=250)**
 9.  App is running under: <http://localhost:8080/>
 10. set up the database with (how each step works you can read below
     under Run different things)
