@@ -112,21 +112,21 @@ Simulate Email sending functionality
 
 ### Tools:
 
-1.  ### Install version 10 of Node: https://nodejs.org/en/download/
+1.  Install version 10 of Node: https://nodejs.org/en/download/
 
-2.  ### Install vue-cli globally: https://cli.vuejs.org/guide/installation.html
+2.  Install vue-cli globally: https://cli.vuejs.org/guide/installation.html
 
-3.  ### Clone project from the Git repository: https://github.com/uzh/marugoto-frontend
+3.  Clone project from the Git repository: https://github.com/uzh/marugoto-frontend
 
-    1.  ### For latest changes - fetch ‘dev’ branch
+    1.  For latest changes - fetch ‘dev’ branch
 
-    2.  ### Run ‘npm install’ to install all dependencies
+    2.  Run ‘npm install’ to install all dependencies
 
 ### Serve for development:
 
--   ### Run ‘npm run serve’ for local development
+-   Run ‘npm run serve’ for local development
 
--   ### App is running under: http://localhost:4020/
+-   App is running under: http://localhost:4020/
 
 ### Build is automated:
 
