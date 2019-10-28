@@ -2,7 +2,7 @@
 
   
 
-![](attachments/596672513/596738049.png?height=400){height="400"}
+![](https://github.com/uzh/marugoto/raw/master/img/596738049.png?height=400)
 
   
 
