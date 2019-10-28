@@ -4,8 +4,10 @@ If the importer is broken without a message right..
 1. run ./shell and then list the topics with "list-topics"
 2. deactivate the topic with problems with "set-topic-state xxxx"
 3. delete the hidden folder in /content/ from the topic (hidden folder name is the importer-id)
-- on test-system it is: plantation-lives => .testenvironment
-- 
+On the test-system it is: 
+- plantation-lives => .testenvironment
+- our test topic => .OnlyTest
+- Trailer => .trailer
 4. remove the file checkpoint file for plantation lives
 run ./lives-in-transit/batch/check_plantation.sh or wait until the importer runs automaticaly 
 
