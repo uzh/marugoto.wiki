@@ -1,24 +1,11 @@
 ## Workflow if importer is broken on test-system of the university
 
 If the importer is broken without a message right..
-
-1.  you can delete the hidden folder in /content/  
-    for plantation lives the are the folders: .testenvironment and
-    .testenvironment
-2.  then remove the file checkpoint file for plantation lives
-3.  run ./lives-in-transit/batch/check\_plantation.sh  
-    now the importer is running....
-4.  if you have afterwards the problem, that there are multiple
-    plantation lives.  
-    first run ./shell  
-    then list the topics with list-topics
-5.  then deactivate the plantation lives with the lowest number.  
-    with set-topic-state xxxx
-
 1. run ./shell and then list the topics with "list-topics"
 2. deactivate the topic with problems with "set-topic-state xxxx"
-3. delete the hidden folder in /content/ for the 
-for plantation-lives it is .testenvironment
+3. delete the hidden folder in /content/ from the topic (hidden folder name is the importer-id)
+- on test-system it is: plantation-lives => .testenvironment
+- 
 4. remove the file checkpoint file for plantation lives
 run ./lives-in-transit/batch/check_plantation.sh or wait until the importer runs automaticaly 
 
