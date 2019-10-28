@@ -187,7 +187,7 @@ have more dialogResponse objects
 
   
 
-      ![](attachments/580419625/761299009.png?height=250){height="250"}
+      ![](https://github.com/uzh/marugoto/raw/master/img/761299009.png?height=250)
 
   
 
