@@ -64,15 +64,14 @@ In the shell write commands like in the example below.
 -   hidden folder will be created with the provided name
 -   entities will be inserted in DB and IDs of them will be written in
     the related json files in the hidden folder.
--   IMPORTANT: running same command again will trigger update.
 
 <!-- -->
 
 At this point all entities should be inserted in the database! After
 this point:
 
--   running the same command will trigger UPDATE
--   for OVERRIDE run:
+-   running the same command with "do-import {/path/to/folder} name_of_the_hidden_folder true" will delete the previous imported topic and delete player state
+-   running the same command with "do-import {/path/to/folder} name_of_the_hidden_folder false" will archive the previous imported topic.
 
 <!-- -->
 
