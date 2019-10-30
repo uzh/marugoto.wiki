@@ -2,7 +2,7 @@
 
 If the importer is broken without a message right..
 1. run ./shell and then list the topics with "list-topics"
-2. deactivate the topic with problems with "set-topic-state xxxx"
+2. deactivate the topic with problems with "set-topic-state false xxx"
 3. delete the hidden folder in /content/ from the topic (hidden folder name is the importer-id)
 On the test-system it is: 
 - plantation-lives => .testenvironment
