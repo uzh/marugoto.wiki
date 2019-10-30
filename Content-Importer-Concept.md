@@ -59,7 +59,7 @@ In the shell write commands like in the example below.
 
 <!-- -->
 
-        do-import {/path/to/folder}/generated name_of_the_hidden_folder
+        do-import {/path/to/folder} name_of_the_hidden_folder true
 
 -   hidden folder will be created with the provided name
 -   entities will be inserted in DB and IDs of them will be written in
@@ -76,7 +76,7 @@ this point:
 
 <!-- -->
 
-    do-import {/path/to/folder}/generated name_of_the_hidden_folder true
+    do-import {/path/to/folder} name_of_the_hidden_folder true
 
 # Topic-File
 
