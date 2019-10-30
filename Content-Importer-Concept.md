@@ -1,13 +1,3 @@
-### Import modes:
-
--   insert =\> the topic will be completely imported and hidden folder
-    with json files will be created.
--   update =\> compares original and hidden folder if there are no
-    differences only content will be updated.
--   override =\> compares original folder with hidden folder if they are
-    differences it will add/remove missing entities. The states of the
-    players for this Topic will be deleted also!
-
 ### Run import from command line with:
 
 java -jar shell-1.0-SNAPSHOT.jar
