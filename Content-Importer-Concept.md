@@ -18,6 +18,7 @@ java -jar shell-1.0-SNAPSHOT.jar
     the database
 -   Resources are in the folder resources and in the entity-file there
     is the filename of the file
+-   delete.playerState=true will delete all game state of all players for this topic! So do not do that on production system!
 
    
 
