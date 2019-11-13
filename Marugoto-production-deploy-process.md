@@ -28,7 +28,7 @@ There are four nodes accessible from bastion: `frontend`/`marugoto`/`db`/`ci-hoo
 ### On server
 
 * The wrangler repo is at `cd ~/lit-content`
-* Discard changes on the remote: `git reset --hard`
+* Discard changes in content repos, i.e. `cd lit-demo && git checkout -- . && cd ..` (find a way to skip this?)
 * Get latest content for all topics: `git submodule update --recursive --remote`
 * `rm LICENSE README.md`, possibly other non-JSON stuff
 * Enter shell: `./shell`
