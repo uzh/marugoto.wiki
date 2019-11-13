@@ -3,8 +3,10 @@
 ## If frontend/backend are changed:
 
 * Make all changes to frontend and backend and content
-* update files containing version with a bumped version
-* `git tag new-version`
+* update files containing version with a bumped <new-version>
+  * Frontend: `.env`, `.env.test`, `.env.production`, `package.json`, then `npm install` to do `package-lock`.json
+  * Backend: find + replace the old with the <new-version>, as it is in many files
+* `git tag <new-version>`
 * `git push --tags`
 
 This will trigger CI, which builds docker images, which you can see on `hub.docker.com/uzhlit`
